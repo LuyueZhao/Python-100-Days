@@ -1,0 +1,36 @@
+# Python-100-Days development dependencies
+# Third-party packages imported across the example code and projects.
+# Pinned to versions compatible with Python 3.12.
+
+# --- Web frameworks (Day41-65) ---
+Django>=4.2,<5.0
+Flask>=3.0
+
+# --- Database drivers / clients (Day36-55, Day66-75) ---
+PyMySQL>=1.1
+redis>=5.0
+pymongo>=4.6
+
+# --- HTTP / web scraping (Day14, Day66-75) ---
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.1
+Scrapy>=2.11
+selenium>=4.18
+aiohttp>=3.9
+
+# --- Imaging / OCR (Day66-75) ---
+Pillow>=10.2
+pytesseract>=0.3.10
+
+# --- GUI / games (Day10, Day13) ---
+pygame>=2.5
+
+# --- Clipboard utilities (Day12) ---
+pyperclip>=1.8
+
+# --- Data processing & visualization (Day76-90) ---
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+openpyxl>=3.1
